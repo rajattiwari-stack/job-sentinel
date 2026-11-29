@@ -896,7 +896,7 @@ companies:
     ats: workday
     slug: jj
     workday_host: jj.wd5.myworkdayjobs.com
-    workday_path: Jj
+    workday_path: jj
     priority: low
     # auto-healed: was workday/jj
   - name: "Lendingkart"
