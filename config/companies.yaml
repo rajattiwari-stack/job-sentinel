@@ -1048,7 +1048,7 @@ companies:
     ats: workday
     slug: arcticwolf
     workday_host: arcticwolf.wd1.myworkdayjobs.com
-    workday_path: external
+    workday_path: External
     priority: unknown
     # auto-healed: was workday/arcticwolf
   - name: "AssemblyAI"
