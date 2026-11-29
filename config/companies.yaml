@@ -771,10 +771,11 @@ companies:
     priority: medium
   - name: "Workday"
     ats: workday
-    slug: "workday"
+    slug: workday
     workday_host: workday.wd5.myworkdayjobs.com
-    workday_path: Workday
+    workday_path: workday
     priority: medium
+    # auto-healed: was workday/workday
   - name: "Workiva"
     ats: workday
     slug: workiva
