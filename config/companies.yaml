@@ -1318,7 +1318,7 @@ companies:
     ats: workday
     slug: micron
     workday_host: micron.wd1.myworkdayjobs.com
-    workday_path: external
+    workday_path: External
     priority: unknown
     # auto-healed: was workday/micron
   - name: "Microsoft"
@@ -1617,7 +1617,8 @@ companies:
     priority: unknown
   - name: "Zoom"
     ats: workday
-    slug: "zoom"
+    slug: zoom
     workday_host: zoom.wd5.myworkdayjobs.com
-    workday_path: Zoom
+    workday_path: zoom
     priority: unknown
+    # auto-healed: was workday/zoom
