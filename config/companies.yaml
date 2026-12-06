@@ -733,10 +733,11 @@ companies:
     priority: medium
   - name: "Unisys"
     ats: workday
-    slug: "unisys"
+    slug: unisys
     workday_host: unisys.wd5.myworkdayjobs.com
-    workday_path: External
+    workday_path: external
     priority: medium
+    # auto-healed: was workday/unisys
   - name: "Upstox"
     ats: smartrecruiters
     slug: "upstox"
