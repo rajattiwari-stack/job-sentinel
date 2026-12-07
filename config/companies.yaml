@@ -192,9 +192,10 @@ companies:
     slug: "coursera"
     priority: medium
   - name: "Cribl"
-    ats: greenhouse
-    slug: "cribl"
+    ats: ashby
+    slug: cribl
     priority: medium
+    # auto-healed: was greenhouse/cribl
   - name: "Cybereason"
     ats: greenhouse
     slug: "cybereason"
