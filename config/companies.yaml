@@ -935,10 +935,11 @@ companies:
     priority: low
   - name: "Pfizer"
     ats: workday
-    slug: "pfizer"
+    slug: pfizer
     workday_host: pfizer.wd1.myworkdayjobs.com
-    workday_path: PfizerCareers
+    workday_path: pfizercareers
     priority: low
+    # auto-healed: was workday/pfizer
   - name: "PlanetScale"
     ats: greenhouse
     slug: "planetscale"
