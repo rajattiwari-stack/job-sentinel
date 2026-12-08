@@ -736,7 +736,7 @@ companies:
     ats: workday
     slug: unisys
     workday_host: unisys.wd5.myworkdayjobs.com
-    workday_path: external
+    workday_path: External
     priority: medium
     # auto-healed: was workday/unisys
   - name: "Upstox"
