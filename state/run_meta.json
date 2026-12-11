@@ -1,17 +1,18 @@
 {
 "heal_attempts": {
-"Abnormal Security": 2,
+"Abnormal Security": 3,
 "Akamai": 2,
-"Atlassian": 2,
-"Balbix": 2,
-"Chargebee": 2,
-"Cybereason": 2,
-"Fortinet": 2,
-"Immunefi": 2,
-"Leapsome": 2,
-"PhonePe": 2,
-"Spring Health": 2,
-"ThreatLocker": 2
+"Atlassian": 3,
+"Balbix": 3,
+"Chargebee": 3,
+"Cybereason": 3,
+"Fortinet": 3,
+"HashiCorp": 1,
+"Immunefi": 3,
+"Leapsome": 3,
+"PhonePe": 3,
+"Spring Health": 3,
+"ThreatLocker": 3
 },
 "last_heal_reset": "2026-12-10T06:32:00"
 }
