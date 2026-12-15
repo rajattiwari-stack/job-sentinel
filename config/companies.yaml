@@ -1397,10 +1397,11 @@ companies:
     priority: unknown
   - name: "Proofpoint"
     ats: workday
-    slug: "proofpoint"
+    slug: proofpoint
     workday_host: proofpoint.wd5.myworkdayjobs.com
-    workday_path: ProofpointCareers
+    workday_path: proofpointcareers
     priority: unknown
+    # auto-healed: was workday/proofpoint
   - name: "Qualys"
     ats: workday
     slug: qualys
