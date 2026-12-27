@@ -498,10 +498,11 @@ companies:
     priority: medium
   - name: "Optiv"
     ats: workday
-    slug: "optiv"
+    slug: optiv
     workday_host: optiv.wd5.myworkdayjobs.com
-    workday_path: Optiv_Careers
+    workday_path: optiv_careers
     priority: medium
+    # auto-healed: was workday/optiv
   - name: "Orca Security"
     ats: greenhouse
     slug: "orcasecurity"
